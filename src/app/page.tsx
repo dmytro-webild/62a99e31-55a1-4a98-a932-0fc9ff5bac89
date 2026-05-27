@@ -63,8 +63,6 @@ export default function LandingPage() {
         <InlineImageSplitTextAbout
           heading={[{ type: "text", content: "La Nostra Storia, il Cuore del Nostro Forno" }]
           }
-          imageSrc="http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-carrying-tray-with-croissants_23-2148334769.jpg"
-          imageAlt="Old family recipe book and traditional baking tools"
           useInvertedBackground={false}
           ariaLabel="Sezione Chi Siamo"
         />
@@ -101,7 +99,7 @@ export default function LandingPage() {
             { id: "prod-3", name: "Pistoccu", price: "€ 4.00", imageSrc: "http://img.b2bpic.net/free-photo/pile-sliced-bread-board-egg-flour-tea-towel-blue-surface_114579-55068.jpg", imageAlt: "Pistoccu, traditional hard Sardinian bread" },
             { id: "prod-4", name: "Pardulas", price: "€ 2.00 /pz", imageSrc: "http://img.b2bpic.net/free-photo/various-cookies-wooden-tray-gray-background_114579-8065.jpg", imageAlt: "Pardulas, Sardinian cheese tarts" },
             { id: "prod-5", name: "Seadas", price: "€ 3.00 /pz", imageSrc: "http://img.b2bpic.net/free-photo/top-view-fresh-buns-bucket-sack-cloth-white-background-with-copy-space_141793-52936.jpg", imageAlt: "Seadas, fried Sardinian pastry with cheese and honey" },
-            { id: "prod-6", name: "Amaretti Sardi", price: "€ 6.50", imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-sugar-cookies-white-background-biscuit-sugar-cookie-sweet-tea-cake_140725-85949.jpg", imageAlt: "Amaretti Sardi, soft almond cookies" }
+            { id: "prod-6", name: "Amaretti Sardi", price: "€ 6.50", imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-sugar-cookies-white-background-biscuit-sugar-cookie-sweet-tea-cake-dessert_140725-85949.jpg", imageAlt: "Amaretti Sardi, soft almond cookies" }
           ]}
         />
       </div>
