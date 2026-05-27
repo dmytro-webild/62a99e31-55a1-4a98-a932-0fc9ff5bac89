@@ -1,7 +1,7 @@
 "use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
-import NavbarLayoutFloatingOverlay from "@/components/navbar/NavbarLayoutLayoutOverlay/NavbarLayoutLayoutOverlay";
+import NavbarLayoutFloatingOverlay from "@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay";
 import HeroBillboardRotatedCarousel from "@/components/sections/hero/HeroBillboardRotatedCarousel";
 import InlineImageSplitTextAbout from "@/components/sections/about/InlineImageSplitTextAbout";
 import FeatureCardTwentyOne from "@/components/sections/feature/FeatureCardTwentyOne";
@@ -57,14 +57,12 @@ export default function LandingPage() {
           autoPlay={true}
           autoPlayInterval={4500}
           ariaLabel="Sezione Hero con carosello di prodotti e paesaggi sardi"
-          useInvertedBackground={true}
         />
       </div>
       <div id="about" data-section="about">
         <InlineImageSplitTextAbout
           heading={[{ type: "text", content: "La Nostra Storia, il Cuore del Nostro Forno" }]
           }
-          description="Il nostro panificio affonda le radici nella tradizione sarda, tramandando di generazione in generazione l'arte della panificazione. Ogni giorno, onoriamo le antiche ricette, utilizzando solo ingredienti genuini e a km 0 per garantire un sapore autentico e inconfondibile che racconta la storia della nostra terra."
           imageSrc="http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-carrying-tray-with-croissants_23-2148334769.jpg"
           imageAlt="Old family recipe book and traditional baking tools"
           useInvertedBackground={false}
@@ -139,9 +137,9 @@ export default function LandingPage() {
           useInvertedBackground={false}
           ariaLabel="Sezione Blog"
           blogs={[
-            { id: "blog-post-1", category: "Ricette", title: "Il Segreto del Pane Carasau Perfetto", excerpt: "Scopri i passaggi e i trucchi per preparare in casa l'iconico pane croccante della Sardegna, un'esperienza culinaria che affonda le radici nella storia pastorale.", imageSrc: "http://img.b2bpic.net/free-photo/chef-holds-fresh-bread-hand-man-preparing-dough-table-kitchen-black-background-healthy-cooking-concept_639032-475.jpg", imageAlt: "Pane Carasau baking process" },
-            { id: "blog-post-2", category: "Tradizione", title: "Un Viaggio nei Borghi del Pane Sardo", excerpt: "Ti portiamo alla scoperta dei piccoli paesi sardi dove l'arte della panificazione è ancora viva, tra forni comunitari e feste dedicate al pane antico.", imageSrc: "http://img.b2bpic.net/free-photo/young-adults-wearing-folk-dance-costume_23-2149646764.jpg", imageAlt: "Picturesque Sardinian village bakery" },
-            { id: "blog-post-3", category: "Ingredienti", title: "I Grani Antichi: Il Tesoro Nascosto della Sardegna", excerpt: "Approfondiamo l'importanza dei grani antichi sardi, la loro coltivazione e come contribuiscono al sapore inconfondibile dei nostri prodotti da forno.", imageSrc: "http://img.b2bpic.net/free-photo/circular-sand-shapes-high-view_23-2148254625.jpg", imageAlt: "Harvesting wheat fields in Sardinia" }
+            { id: "blog-post-1", category: "Ricette", title: "Il Segreto del Pane Carasau Perfetto", excerpt: "Scopri i passaggi e i trucchi per preparare in casa l'iconico pane croccante della Sardegna, un'esperienza culinaria che affonda le radici nella storia pastorale.", imageSrc: "http://img.b2bpic.net/free-photo/chef-holds-fresh-bread-hand-man-preparing-dough-table-kitchen-black-background-healthy-cooking-concept_639032-475.jpg", imageAlt: "Pane Carasau baking process", authorName: "Chef Antonio", authorAvatar: "/avatars/chef_antonio.jpg", date: "2024-03-10" },
+            { id: "blog-post-2", category: "Tradizione", title: "Un Viaggio nei Borghi del Pane Sardo", excerpt: "Ti portiamo alla scoperta dei piccoli paesi sardi dove l'arte della panificazione è ancora viva, tra forni comunitari e feste dedicate al pane antico.", imageSrc: "http://img.b2bpic.net/free-photo/young-adults-wearing-folk-dance-costume_23-2149646764.jpg", imageAlt: "Picturesque Sardinian village bakery", authorName: "Sara Dalla Sardegna", authorAvatar: "/avatars/sara.jpg", date: "2024-02-28" },
+            { id: "blog-post-3", category: "Ingredienti", title: "I Grani Antichi: Il Tesoro Nascosto della Sardegna", excerpt: "Approfondiamo l'importanza dei grani antichi sardi, la loro coltivazione e come contribuiscono al sapore inconfondibile dei nostri prodotti da forno.", imageSrc: "http://img.b2bpic.net/free-photo/circular-sand-shapes-high-view_23-2148254625.jpg", imageAlt: "Harvesting wheat fields in Sardinia", authorName: "Prof. Grano", authorAvatar: "/avatars/prof_grano.jpg", date: "2024-01-15" }
           ]}
         />
       </div>
